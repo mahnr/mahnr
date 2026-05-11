@@ -1,16 +1,21 @@
-## Hi there 👋
+ Hi, I'm Mah Noor 👋
 
-<!--
-**mahnr/mahnr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ 
 
-Here are some ideas to get you started:
+## About Me
+I’m an IT student interested in AI and web development. I like learning new things and working on projects that help me improve my skills.
+I’m currently exploring different technologies and trying to gain practical experience. I’m always willing to learn and grow, and looking forward to building my career in the tech field.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+- Python
+- HTML/CSS
+- Machine Learning
+- Problem Solving
+
+## Projects
+- Emotion Detection from Text Using Machine Learning
+- Demo: https://web-production-3f1bb.up.railway.app
+
+## Contact
+- LinkedIn: www.linkedin.com/in/mahnoor-naseem
+- Email: mahnoornaseeem282@gmial.com 
