@@ -1,7 +1,5 @@
  Hi, I'm Mah Noor 👋
 
- 
-
 ## About Me
 I’m an IT student interested in AI and web development. 
 I like learning new things and working on projects that help me improve my skills.
